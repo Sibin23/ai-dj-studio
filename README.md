@@ -80,4 +80,5 @@ The captured [two-session walkthrough](./evidence/submission-walkthrough.mp4) is
 - [REST and Socket.io reference](./docs/api-websocket.md)
 - [Mongoose schemas and ER diagram](./docs/data-model.md)
 - [Test report and retrospective](./docs/test-report.md)
+- [Technical walkthrough and defense notes](./docs/technical-walkthrough-defense.md)
 - [Postman collection](./postman/AI-DJ-Studio.postman_collection.json)

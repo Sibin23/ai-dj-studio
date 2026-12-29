@@ -42,13 +42,13 @@ Automated checks cover queue voting and deterministic ordering, join/reconnect s
 - Sample WAV serving exists, but user uploads do not.
 - No Dockerfile/Compose configuration was delivered.
 - A separate source-copy check installed both packages, seeded three tracks, started the API and React client using README setup, and authenticated a fresh browser session. The five-client load run passed the configured latency/sync thresholds in this local environment; it is not a production-scale benchmark.
-- The provided workspace has no `.git` metadata. Git history, commit contents, and worktree status therefore could not be audited; source-path secret-pattern checks are not a substitute for a history audit.
+- The Git history includes the completed-project snapshot and this defense-prep documentation update on `main`, plus a separate baseline checkpoint outside its ancestry; it is not a full incremental development history. Audits found no tracked `.env`, `node_modules`, `dist`, `build`, or `coverage` paths and no high-confidence credential-pattern matches. The local root `.env` is ignored and untracked.
 - Prior dependency review noted two critical MongoDB-driver advisories through the current Mongoose dependency tree. No forced breaking major upgrade was made; dependency remediation should be planned and verified separately.
 
 ## Recommended next steps
 
-1. Repeat the clean-room check from a real Git clone once repository metadata/remote access is available.
+1. Re-run setup and tests from the tagged commit when preparing a release on another machine.
 2. Repeat load testing at 10–25 clients and with representative datasets/workloads; archive each report with sample counts and environment details.
 3. Evaluate sentiment and recommendations against a labeled dataset and held-out interaction set, not built-in synthetic examples.
 4. Decide whether production deployment requires durable/distributed lounge state, external AI generation, audio uploads, and container orchestration.
-5. Inspect the actual Git history once repository metadata is available and remediate the MongoDB advisory through a tested dependency upgrade.
+5. Recover the original incremental development history if it must be preserved; do not reconstruct it from the final snapshot. Remediate the MongoDB advisory through a tested dependency upgrade.
