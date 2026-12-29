@@ -1,0 +1,115 @@
+{
+  "generatedAt": "2026-12-29T20:43:12.777Z",
+  "environment": {
+    "os": "Windows 10.0.26300",
+    "node": "v23.9.0",
+    "npm": "11.2.0",
+    "database": "Isolated local MongoDB database ai-dj-studio-cleanroom-20261230",
+    "setup": "Separate source copy without the original .env or node_modules"
+  },
+  "baseUrl": "http://127.0.0.1:3000",
+  "loungeId": "6b341b600d51e03a8000688d",
+  "benchmarkDataNote": {
+    "sentiment": "built-in labeled sanity set",
+    "recommendation": "synthetic held-out recommendation cases"
+  },
+  "load": {
+    "simulatedClients": 5,
+    "queueTracksVoted": 2,
+    "concurrentVotes": 10,
+    "chatMessages": 25,
+    "queueStateSyncDrift": {
+      "count": 35,
+      "p95Ms": 0.59,
+      "maxMs": 0.78,
+      "unit": "ms",
+      "finalQueueConsistent": true
+    },
+    "socketFanout": {
+      "count": 35,
+      "p95Ms": 12.6,
+      "maxMs": 12.6,
+      "unit": "ms"
+    },
+    "joinSnapshot": {
+      "count": 5,
+      "p95Ms": 18.96,
+      "maxMs": 18.96,
+      "unit": "ms"
+    },
+    "sentiment": {
+      "positiveToneBurstDetected": true,
+      "latestScore": 1
+    },
+    "presenceCount": 5,
+    "nonAiRest": {
+      "sampleCount": 20,
+      "p95Ms": 4.91,
+      "maxMs": 10.38
+    },
+    "aiTransition": {
+      "sampleCount": 10,
+      "endToEndP95Ms": 14.09,
+      "serverGenerationP95Ms": 3.24
+    }
+  },
+  "offlineBenchmarks": {
+    "dataset": {
+      "sentiment": "built-in labeled sanity set",
+      "recommendation": "synthetic held-out recommendation cases"
+    },
+    "sentiment": {
+      "correct": 30,
+      "total": 30,
+      "accuracy": 1,
+      "target": 0.85,
+      "passed": true
+    },
+    "recommendation": {
+      "cases": 3,
+      "precisionAt5ByCase": [
+        1,
+        1,
+        1
+      ],
+      "precisionAt5": 1,
+      "target": 0.6,
+      "passed": true
+    }
+  },
+  "targets": {
+    "queueStateSyncDrift": {
+      "measuredMs": 0.78,
+      "limitMs": 100,
+      "passed": true
+    },
+    "socketFanout": {
+      "measuredP95Ms": 12.6,
+      "limitMs": 500,
+      "passed": true
+    },
+    "nonAiRest": {
+      "measuredP95Ms": 4.91,
+      "limitMs": 200,
+      "passed": true
+    },
+    "aiTransition": {
+      "measuredEndToEndP95Ms": 14.09,
+      "measuredServerGenerationP95Ms": 3.24,
+      "limitMs": 3000,
+      "passed": true
+    },
+    "sentimentAccuracy": {
+      "measured": 1,
+      "target": 0.85,
+      "passed": true
+    },
+    "recommendationPrecisionAt5": {
+      "measured": 1,
+      "target": 0.6,
+      "passed": true
+    }
+  },
+  "passed": true,
+  "reportPath": "E:\\Brototype\\Projects\\spotify dj\\ai-dj-studio\\evidence\\clean-room-kpi-report.json"
+}

@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-29T20:24:59.436Z",
+  "stages": [
+    {
+      "name": "Two sessions join one lounge",
+      "beganAtSeconds": 0.9,
+      "loungeName": "Evidence Mix",
+      "loungeId": "6b34171d1f0b306b5e21c131",
+      "inviteCode": "0C63C45933",
+      "presenceCount": 2
+    },
+    {
+      "name": "Live vote reorders shared queue",
+      "beganAtSeconds": 2.7,
+      "queueBefore": [
+        "Neon Drift",
+        "Midnight Current",
+        "Aurora Steps"
+      ],
+      "voter": "Demo Guest",
+      "votedTrack": "Aurora Steps",
+      "queueAfter": [
+        "Aurora Steps",
+        "Neon Drift",
+        "Midnight Current"
+      ]
+    },
+    {
+      "name": "Sentiment moves after positive burst",
+      "beganAtSeconds": 3,
+      "before": "0 recent messages · neutral mix weighting",
+      "after": "positive burst · favoring higher energy and faster tempo",
+      "score": "+1.00",
+      "burstMessages": 5
+    },
+    {
+      "name": "Segue reasoning and cited listener answer",
+      "beganAtSeconds": 4.5,
+      "recommendation": "Midnight Current\nAI DJ Studio Sample · 125 BPM · 9A\nMatch reasoning: 61% overall · Camelot 75% · BPM 34% · acoustic 82%\nIn queue",
+      "banter": "As Aurora Steps by AI DJ Studio Sample winds down, bring in Midnight Current by AI DJ Studio Sample. The handoff moves from 130 to 125 BPM and 10A to 9A. No recorded outro cue was found, so keep the handoff flexible.\n\nTimeline #2 · track added\ntrack added: Midnight Current by AI DJ Studio Sample\nTimeline #3 · track added\ntrack added: Aurora Steps by AI DJ Studio Sample\nTimeline #4 · track reordered\ntrack reordered: Aurora Steps by AI DJ Studio Sample\nTimeline #5 · track started\ntrack started: Aurora Steps by AI DJ Studio Sample",
+      "segueCitations": [
+        "Timeline #2 · track addedtrack added: Midnight Current by AI DJ Studio Sample",
+        "Timeline #3 · track addedtrack added: Aurora Steps by AI DJ Studio Sample",
+        "Timeline #4 · track reorderedtrack reordered: Aurora Steps by AI DJ Studio Sample",
+        "Timeline #5 · track startedtrack started: Aurora Steps by AI DJ Studio Sample"
+      ],
+      "answer": "Based on the lounge timeline: The timeline records track started for Aurora Steps by AI DJ Studio Sample. The timeline records track reordered for Aurora Steps by AI DJ Studio Sample. The timeline records track added for Aurora Steps by AI DJ Studio Sample. The timeline records track added for Midnight Current by AI DJ Studio Sample. The timeline records track added for Neon Drift by AI DJ Studio Sample.\n\nTimeline #5 · track started\ntrack started: Aurora Steps by AI DJ Studio Sample\nTimeline #4 · track reordered\ntrack reordered: Aurora Steps by AI DJ Studio Sample\nTimeline #3 · track added\ntrack added: Aurora Steps by AI DJ Studio Sample\nTimeline #2 · track added\ntrack added: Midnight Current by AI DJ Studio Sample\nTimeline #1 · track added\ntrack added: Neon Drift by AI DJ Studio Sample",
+      "qaCitations": [
+        "Timeline #5 · track startedtrack started: Aurora Steps by AI DJ Studio Sample",
+        "Timeline #4 · track reorderedtrack reordered: Aurora Steps by AI DJ Studio Sample",
+        "Timeline #3 · track addedtrack added: Aurora Steps by AI DJ Studio Sample",
+        "Timeline #2 · track addedtrack added: Midnight Current by AI DJ Studio Sample",
+        "Timeline #1 · track addedtrack added: Neon Drift by AI DJ Studio Sample"
+      ]
+    },
+    {
+      "name": "Soundclash vote resolves and splices winner",
+      "beganAtSeconds": 4.9,
+      "preBattleQueue": [
+        "Neon Drift",
+        "Midnight Current"
+      ],
+      "vote": "Midnight Current",
+      "result": "Winner: Midnight Current\nThe winner is at the front of the queue.",
+      "queueAfter": [
+        "Midnight Current"
+      ],
+      "resolutionSeconds": 30
+    }
+  ],
+  "assertions": {},
+  "rbac": {
+    "request": "POST /api/v1/tracks (listener token)",
+    "status": 403,
+    "response": {
+      "error": "Insufficient permissions"
+    },
+    "expected": 403
+  },
+  "analytics": {
+    "eventCount": 6,
+    "summary": {
+      "added": 3,
+      "removed": 1,
+      "reordered": 1,
+      "started": 1,
+      "completed": 0,
+      "skipped": 0,
+      "matchedCompletions": 0,
+      "matchedSkips": 0,
+      "orphanTerminations": 0,
+      "openPlays": 1
+    }
+  },
+  "elapsedSeconds": 39,
+  "recording": {
+    "path": "E:\\Brototype\\Projects\\spotify dj\\ai-dj-studio\\evidence\\submission-walkthrough.mp4",
+    "bytes": 2421107,
+    "layout": "host and guest sessions side-by-side"
+  }
+}

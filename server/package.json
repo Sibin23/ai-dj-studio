@@ -1,0 +1,26 @@
+{
+  "name": "ai-dj-studio-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed:tracks": "node scripts/seedTracks.js",
+    "benchmark:kpis": "node scripts/benchmarkKpis.js",
+    "simulate:crowd": "node scripts/simulateCrowd.js",
+    "loadtest": "node scripts/loadTest.js",
+    "test": "jest --runInBand tests/acousticMatcher.test.js tests/ragService.test.js tests/latencyTracker.test.js tests/sentimentAggregator.test.js tests/soundclash.test.js tests/writeBuffer.test.js tests/hybridScorer.test.js tests/recommendationService.test.js tests/sessionAnalytics.test.js tests/trackValidation.test.js tests/api-rbac.test.js tests/safeLogger.test.js && node --test tests/auth-seed.test.js tests/lounge-state.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "socket.io-client": "^4.8.4",
+    "supertest": "^7.3.2"
+  }
+}
